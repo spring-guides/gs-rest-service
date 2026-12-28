@@ -17,6 +17,9 @@ public class GreetingController {
     return new Greeting(counter.incrementAndGet(), template.formatted(name));
   }
 
+
+  
+
   @GetMapping("/greetingss")
   public Greeting greetings(@RequestParam(defaultValue = "World") String name) {
     return new Greeting(counter.incrementAndGet(), template.formatted(name));
